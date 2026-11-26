@@ -22,7 +22,7 @@ kitscan looks in those places and tells you where your Secret Key is, without pr
   `.icloud` placeholders) are judged by name, because reading them would download them. `--include-online-only`
   reads them anyway.
 - Python 3.10 or newer, standard library only. This is the code behind the TrickyWorld article
-  [1Password Breach: Is Your Emergency Kit Exposed?](https://www.trickyworld.in/computer-tricks/cyber-security/1password-breach-emergency-kit/)
+  [1Password Breach: Is Your Emergency Kit Safe?](https://www.trickyworld.in/computer-tricks/cyber-security/1password-breach-emergency-kit/)
 
 Not affiliated with 1Password.
 
