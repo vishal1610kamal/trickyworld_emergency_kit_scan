@@ -1,0 +1,25 @@
+kitscan 1.0.0: read-only. It read files; it wrote, moved and sent nothing.
+Looked in: Documents, Downloads, Dropbox (4 folders, 3 files).
+
+[1] ~/Documents/passwords.txt
+    where: Documents (this computer only)
+    why:   Secret Key in the text
+    key:   A3-EXAMPL-******-*****-*****-*****-*****  (fingerprint b313a731ab)
+
+[2] ~/Downloads/1Password Emergency Kit A3-EXAMPL-example-team.pdf
+    where: Downloads (this computer only)
+    why:   named like an Emergency Kit; Secret Key in the PDF's document properties; Secret Key on the page; Setup Code link with the Secret Key
+    key:   A3-EXAMPL-******-*****-*****-*****-*****  (fingerprint b313a731ab, same key as [1])
+
+[3] ~/Dropbox/Backups/1Password Emergency Kit.pdf
+    where: Dropbox (synced to the cloud)
+    why:   named like an Emergency Kit; Secret Key in the PDF's document properties; Secret Key on the page; Setup Code link with the Secret Key
+    key:   A3-EXAMPL-******-*****-*****-*****-*****  (fingerprint b313a731ab, same key as [1])
+
+Found 3 file(s): 3 hold 1 distinct Secret Key(s), 1 of them in cloud-synced folders; 0 are only named like a kit.
+
+* A copy sits in a cloud-synced folder, an email or an archive, so it has left this computer. If you can't rule out that someone else reached it, regenerate your Secret Key: sign in on 1Password.com, select your name > Manage Account > Regenerate Secret Key, and save the new Emergency Kit somewhere safe. Then delete the old copies, including the cloud service's deleted files and version history.
+
+* Keep one printed Emergency Kit (write your account password on paper only), then delete the digital copies you don't need and empty the Trash. If this computer may have had malware, regenerate the Secret Key as well.
+
+Not checked: photos or scans of a kit, the QR code image, and other computers, phones, email accounts or cloud services you use.
